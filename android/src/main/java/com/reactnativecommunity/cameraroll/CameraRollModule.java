@@ -649,7 +649,7 @@ public class CameraRollModule extends ReactContextBaseJavaModule {
       }
       try {
         retriever.release();
-      } catch (RuntimeException e) {
+      } catch (IOException e) {
         // Do nothing. We can't handle this, and this is usually a system problem
       }
     }
@@ -716,7 +716,7 @@ public class CameraRollModule extends ReactContextBaseJavaModule {
           }
           try {
             retriever.release();
-          } catch (RuntimeException e) {
+          } catch (IOException e) {
             // Do nothing. We can't handle this, and this is usually a system problem
           }
         } else {
